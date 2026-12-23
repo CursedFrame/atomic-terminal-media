@@ -1,0 +1,32 @@
+name: Atomic Terminal problem
+description: Report a problem with the Atomic Terminal extension for VS Code.
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What you did, what you expected and what you saw instead. Screenshots help. Reports are public, so leave out anything private.
+    validations:
+      required: true
+  - type: dropdown
+    id: theme
+    attributes:
+      label: Theme
+      description: The color theme you were using.
+      options:
+        - Atomic Terminal Green
+        - Atomic Terminal Amber
+        - Atomic Terminal Blue
+        - Atomic Terminal White
+        - Atomic Terminal High Contrast
+        - A different theme
+    validations:
+      required: true
+  - type: input
+    id: vscode-version
+    attributes:
+      label: VS Code version
+      description: "In VS Code: Help > About. On a Mac: Code > About Visual Studio Code."
+      placeholder: "1.151.0"
+    validations:
+      required: true
